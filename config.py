@@ -7,8 +7,8 @@ FLEET_MIN              = 2       # 임무 유지 최소 기체 수
 DRONE_IDS              = ["drone-001", "drone-002", "drone-003"]
 
 # ── GPS / GNSS ─────────────────────────────────────────
-GPS_SAT_WARNING        = 25      # 위성 수 경고
-GPS_SAT_CRITICAL       = 20      # 위성 수 위험 → RTL
+GPS_SAT_WARNING        = 8      # 위성 수 경고
+GPS_SAT_CRITICAL       = 6      # 위성 수 위험 → RTL
 
 # ── 모터 RPM ───────────────────────────────────────────
 RPM_DIFF_WARNING       = 0.10    # 편차 10% → 경고
